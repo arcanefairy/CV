@@ -1,0 +1,497 @@
+body {font-family: "Century Gothic", AppleGothic, Arial, Helvetica, sans-serif; margin: 0; padding: 0; 
+    background-color: #ffe2ed;
+} 
+
+
+nav, section, article, footer {padding: 12px; margin: 8px;} 
+
+header {
+    padding: 20px 30px; 
+    margin: 0px;
+    background-image: linear-gradient(to left, #ec539b, #f499ba);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    }
+
+nav {
+    border-radius: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(6px);
+} 
+
+hr { 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 97%;
+    color: #d3074e;
+    border-width: 5px;
+}
+
+.profile-picture:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(1.10);
+    transition: 0.3s;
+}
+
+.profile-picture {
+    width: 150px;  
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ed4294; 
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.glass0 {
+  box-shadow: inset 0 0 15px rgba(135, 135, 135, .1), 0 0 18px 3px rgba(0, 0, 0, .3);
+}
+
+
+nav a {
+    color: rgb(30, 30, 30);
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #e171a243;
+    color: black;
+}
+
+nav ul {list-style: none; padding: 0;} /*Selecciona las listas*/
+
+nav li {display: inline; margin-right: 10px;} 
+
+footer {
+    background: #f562a7; 
+    color: #fff;
+    border-radius: 12px;
+    padding: 10px 5px; 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1); 
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Contenedor de redes sociales */
+.social-links {
+    margin: 5px 0; /* Espacio arriba y abajo */
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 30px; /* Tamaño de los iconos */
+    margin: 0 15px;  /* Espacio entre los iconos */
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: scale(1.2); /* Efecto de zoom al pasar el mouse */
+    color: #ecafd2; /* Color suave al pasar el mouse */
+}
+
+/* Botón de descarga de CV */
+.button-cv-footer {
+    background-color: #fff; /* Fondo blanco para que destaque */
+    color: #d51974; /* Texto con el color de tu tema */
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: "Century Gothic";
+    display: inline-block; /* Permite aplicar padding y margin */
+    margin-top: 10px;
+    border: 2px solid #fff;
+    transition: all 0.3s ease;
+}
+
+.button-cv-footer:hover {
+    background-color: transparent; /* Fondo transparente al pasar el mouse */
+    color: #fff; /* Texto blanco */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Texto de copyright */
+.copyright {
+    margin-top: 25px;
+    font-size: 0.8em;
+    opacity: 0.8; /* Lo hace un poco más sutil */
+}
+
+img { max-width: 100%; height: auto;} 
+
+.space-header {
+    margin-top: -5px;
+}
+
+.muted {
+    color: rgb(46, 46, 46); font-size: 0.9em; text-align: center;} 
+
+h1 {
+    color: #ecafd2;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: 1px 1px 8px #9d1947;
+}
+
+h2 {
+    color: #ee4b9a; 
+    border-bottom: 2px solid #ee4b9a;
+    padding-bottom: 4px;
+}
+
+.pasatiempo {
+    margin-left: 4px;
+}
+
+.space-ul {
+    margin-top: 12px;
+}
+
+.h2-inicio {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.formacion-class {
+    color: #971152;
+    font-style: italic;
+    padding-bottom: 4px;
+    font-size: 20px;
+}
+
+.progress-bar-color {
+    background-color: #ed4294;
+}
+
+.info {
+    margin-top: -10px;
+    color: #5d5d5d;
+    font-style: italic;
+    font-size: small;
+}
+
+.h3-inicio {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+section, article {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/*Propiedades del formulario y botón*/
+input, textarea, button {
+    margin-left: 170px;
+    width: 70%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: "Century Gothic";
+}
+
+
+label {
+    margin-left: 170px;
+}
+
+textarea {
+    resize: none;
+}
+
+.space-footer {
+    margin-top: 15px;
+}
+
+.button-contacto {
+    width: 71%;
+    font-family: "Century Gothic";
+    background-color: #ee4b9a;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-contacto:hover {
+    background: #d51974;
+    transform: translate(-2px);
+    box-shadow: 0 4px 6px rgba(139, 38, 92, 0.2);
+}
+
+.modal-btn {
+    display: block; 
+    margin-top: 20px; 
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    max-width: 300px; 
+    font-family: "Century Gothic";
+    background-color: #ee4b9a;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+.modal-btn:hover {
+    background: #d51974;
+}
+
+.button-cv {
+    display: block; 
+    margin-top: 15px;
+    margin-bottom: 5px; 
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    max-width: 300px; 
+    font-family: "Century Gothic";
+    background-color: #ee4b9a;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-cv:hover {
+    background: #d51974;
+    box-shadow: 0 4px 6px rgba(139, 38, 92, 0.2);
+}
+
+/* Destacar información */
+
+.highlight {
+    background-color: #fffa9e; /* amarillo suave */
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/*Con esto se organizan info en dos columnas */
+.grid-2 {
+    display: grid;
+    grid-template-columns:  1fr 1fr;
+    gap: 16px;
+}
+
+.display {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr
+    1fr;
+
+}
+
+.more-space {
+    margin-left: 5px;
+}
+
+
+.columnas {
+    margin-left: 4px;
+    font-weight: bold;
+}
+
+ul {
+   list-style-type: square;
+}
+
+li::marker{
+    color: #9acd68;
+}
+
+a:visited {
+    color: #d51974
+}
+
+.h3-article {
+    color: #d51974;
+    text-align: center;
+    font-size: 20px;
+}
+
+.text-article {
+    text-align: justify;
+    font-size: 16px;
+}
+
+table {
+  border-collapse: collapse; 
+  width: 50%;
+}
+
+.center { /* Para centrar la tabla */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: center;
+}
+
+thead th {
+    position: sticky;
+    top: 72px;
+    background: #ed4294;
+    color: #fff;
+    z-index: 1;
+    letter-spacing: .5px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #ca5787;
+}
+
+table tr:nth-child(even) { /* Color de fondo para las filas de número par */
+    background-color: #f7f7f7;
+}
+
+table tr:nth-child(odd) { /* Color de fondo para las filas de número impar */
+    background-color: #ffe2ed;
+}
+
+tr:hover {background-color: #e295b5;}
+
+article:hover {
+    background-color: #fc74b494;
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    padding: 2px;
+}
+
+h1,h2,h3 {
+    letter-spacing: 1px;
+}
+
+.h1-header {
+    margin-top: 15px;
+    font-size: 32px;
+}
+
+
+section {
+    background: #f7f7f7;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+#bienvenida-popup {
+    position: fixed; /* Fija la posición en la ventana de navegación */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+    display: flex; /* Para centrar el contenido fácilmente */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+    transition: opacity 0.5s ease; /* Transición para un efecto de desvanecimiento */
+}
+
+/* El contenido interno del popup */
+.contenido-popup {
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 80%;
+    max-width: 500px;
+    transform: scale(0.9); /* Reducido al inicio para el efecto de "zoom" */
+    transition: transform 0.5s ease;
+}
+
+/* Clase para ocultar el popup al inicio */
+.oculto {
+    opacity: 0;
+    pointer-events: none; /* Evita que el usuario interactúe con el popup cuando está oculto */
+}
+
+.badge-color {
+    background-color: #de277f;
+}
+
+/* Clase para mostrar el popup y animarlo */
+.visible {
+    opacity: 1;
+}
+
+.visible .contenido-popup {
+    transform: scale(1); 
+}
+
+/* Para mover la flecha de 'anterior' hacia la derecha */
+.carousel-control-prev {
+  left: -10rem; 
+}
+
+/* Para mover la flecha de 'siguiente' hacia la izquierda */
+.carousel-control-next {
+  right: 1rem; 
+}
+
+#skillmap img {
+    height: 450px;
+    width: 500px;
+    display: block;   
+    margin: 20px auto;   
+    border: 3px solid #ca5787;   
+    border-radius: 10px;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+}
+
+    #skillmap img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.msg-center {
+    text-align: center;
+}
+
+.time {
+    margin-top: 10px;
+}
+

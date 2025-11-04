@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!--
+Proyecto: mi sitio web personal
+objetivo: Prácticar todos los puntos de la Unidad 1
+-->
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>CV Adriana Leon</title>
+    </head>
+    <body>
+        <!-- Header: Encabezado de la página-->
+         <header>
+          <div class="header-info">
+            <h1 class="h1-header">ADRIANA LEON CAMACHO</h1>
+            <!-- Agrega una frase corta que te describa -->
+             <p class="muted">Estudiante de Ingeniería en Sistemas de Información</p>
+             </div>
+            <img src="/CV copy/imagenes/yop.jpg" alt="Foto de perfil" class="profile-picture">
+         </header>
+
+         <!-- Nav: Barra de navegación -->
+          <nav class="glass0">
+            <ul>
+                <!-- TODO: Crea enlaces internos a las secciones de la página -->
+                 <li><a href="index.html">Inicio</a></li>
+                 <li><a href="galeria.html">Galería</a></li>
+                 <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </nav>
+
+         <!-- SECTION CONTACTO -->
+             <section id="contacto">
+                <h2>Contacto</h2>
+                <!-- FORMULARIO -->
+                 <form>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre"><br><br>
+
+                    <!-- Crea campo para correo -->
+                     <label for="correo">Correo:</label><br>
+                     <input type="email" id="correo" name="correo"><br><br>
+
+                     <label for="mensaje">Mensaje:</label><br>
+                     <textarea id="mensaje" name="mensaje" rows="4"></textarea><br><br>
+                    
+                     <button type="submit" class="button-contacto">Enviar</button>
+                    </form>
+             </section>
+
+             <footer>
+                <p>2025 Adriana Leon</p>
+             </footer>
+
+    </body>
+</html>
